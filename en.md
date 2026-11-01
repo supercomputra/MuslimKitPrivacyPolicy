@@ -2,7 +2,7 @@
 
 Effective date: 1 November 2026
 
-MuslimKit is an independent app for iPhone, iPad and Apple Watch that shows prayer times, a Qibla compass and the Quran. It is made by Putra Z, an independent developer ("we" or "us"). This policy explains what happens to your information when you use the app.
+MuslimKit is an app for iPhone, iPad and Apple Watch that shows prayer times, a Qibla compass and the Quran. It is made by Putra Z, an independent developer ("we" or "us"). This policy explains what happens to your information when you use the app.
 
 ## In short
 

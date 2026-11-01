@@ -2,7 +2,7 @@
 
 Tanggal berlaku: 1 November 2026
 
-MuslimKit adalah aplikasi independen untuk iPhone, iPad, dan Apple Watch yang menampilkan jadwal shalat, kompas kiblat, dan Al-Quran. Aplikasi ini dibuat oleh Putra Z, pengembang independen ("kami"). Kebijakan ini menjelaskan apa yang terjadi pada informasi Anda saat Anda menggunakan aplikasi ini.
+MuslimKit adalah aplikasi untuk iPhone, iPad, dan Apple Watch yang menampilkan jadwal shalat, kompas kiblat, dan Al-Quran. Aplikasi ini dibuat oleh Putra Z, pengembang independen ("kami"). Kebijakan ini menjelaskan apa yang terjadi pada informasi Anda saat Anda menggunakan aplikasi ini.
 
 ## Singkatnya
 
